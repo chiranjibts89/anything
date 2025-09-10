@@ -43,7 +43,12 @@ PrismWorlds is a comprehensive gamified environmental education platform designe
 
 ### Styling & Design System
 - **Glass Morphism UI** - Modern frosted glass design elements
-- **Custom Color Palette** - Environmentally-inspired color scheme
+- **Custom Color Palette** - Environmentally-inspired color scheme:
+  - Primary: #F8D991 (CTAs, highlights, important elements)
+  - Secondary: #F6B080 (progress indicators, success states)
+  - Accent: #E1664C (links, interactive elements)
+  - Highlights: #F58B60 (badges, achievements)
+  - Background: #091D23 and #774C3E (gradients/sections)
 - **Responsive Design** - Mobile-first approach with breakpoints
 - **CSS Grid & Flexbox** - Modern layout systems
 
@@ -139,6 +144,8 @@ The project uses environment variables for configuration. Create a `.env` file i
 - **Community Features** - Student collaboration and competition
 - **Teacher Portal** - Class management and progress monitoring
 - **Responsive Design** - Works on all devices and screen sizes
+- **Points Shop** - Reward system with avatars, achievements, and power-ups
+- **Profile Management** - Customizable user profiles with reward integration
 
 ### Development Notes
 - The project uses TypeScript for type safety
@@ -146,5 +153,14 @@ The project uses environment variables for configuration. Create a `.env` file i
 - Framer Motion provides smooth animations
 - Local storage is used for data persistence
 - The app is fully responsive and mobile-friendly
+- Sound effects enhance user interaction
+- 3D Spline integration provides immersive experiences
+
+### Recent Enhancements
+- **Full Ranking Leaderboards** - Complete leaderboard system with custom color scheme
+- **Points Shop Integration** - Authentication flow for shop access
+- **Profile Edit System** - Comprehensive profile management with reward application
+- **Demo Page** - Placeholder for future video integration
+- **Seamless Gradients** - Improved visual flow across sections
 
 For any issues or questions, please refer to the documentation or contact the development team.

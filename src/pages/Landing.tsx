@@ -28,7 +28,10 @@ const Landing: React.FC = () => {
     setShowLogin(null);
     window.location.href = showLogin === "student" ? "/dashboard" : "/teacher";
   };
-  removeEventListener;
+
+  const handleShopButtonClick = () => {
+    setShowLogin("student");
+  };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#091D23] to-[#774C3E]">
